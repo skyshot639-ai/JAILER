@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JAILER AGENCY 2</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2058108538128450');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2058108538128450&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#05070d;
+overflow-x:hidden;
+color:white;
+position:relative;
+
+}
+
+/* ===========================
+BACKGROUND
+=========================== */
+
+body::before{
+
+content:"";
+position:fixed;
+width:600px;
+height:600px;
+background:#00c8ff;
+filter:blur(220px);
+opacity:.16;
+left:-180px;
+top:-150px;
+animation:moveOne 12s infinite alternate;
+z-index:-3;
+
+}
+
+body::after{
+
+content:"";
+position:fixed;
+width:500px;
+height:500px;
+background:#ff8a00;
+filter:blur(200px);
+opacity:.18;
+right:-150px;
+bottom:-120px;
+animation:moveTwo 10s infinite alternate;
+z-index:-3;
+
+}
+
+@keyframes moveOne{
+
+0%{
+transform:translate(0,0);
+}
+
+100%{
+transform:translate(120px,60px);
+}
+
+}
+
+@keyframes moveTwo{
+
+0%{
+transform:translate(0,0);
+}
+
+100%{
+transform:translate(-90px,-60px);
+}
+
+}
+
+/* STARS */
+
+.stars{
+
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-2;
+
+}
+
+.star{
+
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+animation:blink 2s infinite;
+
+}
+
+@keyframes blink{
+
+0%{
+opacity:.2;
+transform:scale(.5);
+}
+
+50%{
+opacity:1;
+transform:scale(1.4);
+}
+
+100%{
+opacity:.2;
+transform:scale(.5);
+}
+
+}
+
+/* ===========================
+MAIN
+=========================== */
+
+.wrapper{
+
+width:100%;
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+padding:70px 18px;
+
+}
+
+/* CARD */
+
+.card{
+
+width:100%;
+max-width:420px;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:26px;
+
+padding:28px;
+
+box-shadow:
+
+0 20px 60px rgba(0,0,0,.35),
+
+0 0 50px rgba(0,200,255,.08);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+width:180px;
+
+height:180px;
+
+background:linear-gradient(45deg,#00d0ff,#00ff88);
+
+filter:blur(80px);
+
+opacity:.20;
+
+top:-70px;
+
+right:-50px;
+
+}
+
+.card::after{
+
+content:"";
+
+position:absolute;
+
+width:180px;
+
+height:180px;
+
+background:linear-gradient(45deg,#ff9800,#ff0066);
+
+filter:blur(90px);
+
+opacity:.18;
+
+bottom:-80px;
+
+left:-80px;
+
+}
+
+/* LOGO */
+
+.logo{
+
+width:130px;
+
+height:130px;
+
+margin:auto;
+
+border-radius:50%;
+
+padding:5px;
+
+background:linear-gradient(135deg,#00d0ff,#00ff88,#ff9900);
+
+animation:rotateGlow 8s linear infinite;
+
+}
+
+.logo img{
+
+width:100%;
+
+height:100%;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:4px solid #081018;
+
+}
+
+@keyframes rotateGlow{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* TEXT */
+
+.title{
+
+margin-top:20px;
+
+font-size:30px;
+
+font-weight:800;
+
+text-align:center;
+
+background:linear-gradient(90deg,#fff,#ffd54f);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+.subtitle{
+
+margin-top:10px;
+
+text-align:center;
+
+font-size:15px;
+
+color:#cbd6e5;
+
+line-height:28px;
+
+}
+
+.highlight{
+
+color:#00ffd0;
+
+font-weight:700;
+
+}
+/* ===========================
+BUTTONS
+=========================== */
+
+.btn{
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+width:100%;
+
+height:58px;
+
+margin-top:20px;
+
+border-radius:60px;
+
+text-decoration:none;
+
+font-size:17px;
+
+font-weight:700;
+
+letter-spacing:.4px;
+
+color:white;
+
+position:relative;
+
+overflow:hidden;
+
+transition:.35s;
+
+background:linear-gradient(90deg,#00c6ff,#0072ff);
+
+box-shadow:
+
+0 10px 35px rgba(0,140,255,.35),
+
+0 0 35px rgba(0,180,255,.25);
+
+}
+
+.btn:hover{
+
+transform:translateY(-4px);
+
+box-shadow:
+
+0 18px 40px rgba(0,150,255,.45),
+
+0 0 45px rgba(0,180,255,.35);
+
+}
+
+.btn::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:70%;
+
+height:100%;
+
+background:rgba(255,255,255,.28);
+
+transform:skewX(-25deg);
+
+transition:.7s;
+
+}
+
+.btn:hover::before{
+
+left:140%;
+
+}
+
+/* ===========================
+FEATURE BOXES
+=========================== */
+
+.grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:14px;
+
+margin-top:28px;
+
+}
+
+.box{
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:18px;
+
+padding:18px;
+
+text-align:center;
+
+transition:.35s;
+
+}
+
+.box:hover{
+
+transform:translateY(-6px);
+
+background:rgba(255,255,255,.08);
+
+}
+
+.icon{
+
+font-size:30px;
+
+margin-bottom:8px;
+
+}
+
+.box h3{
+
+font-size:15px;
+
+margin-bottom:8px;
+
+}
+
+.box p{
+
+font-size:12px;
+
+line-height:20px;
+
+color:#b8c4d8;
+
+}
+
+/* ===========================
+COUNTDOWN
+=========================== */
+
+.timer{
+
+margin-top:25px;
+
+padding:16px;
+
+border-radius:16px;
+
+background:rgba(255,255,255,.04);
+
+border:1px solid rgba(255,255,255,.08);
+
+text-align:center;
+
+}
+
+.timer-title{
+
+font-size:14px;
+
+color:#b7c5d7;
+
+}
+
+.time{
+
+font-size:38px;
+
+font-weight:800;
+
+margin-top:10px;
+
+color:#00ffd5;
+
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+.footer{
+
+margin-top:30px;
+
+text-align:center;
+
+font-size:13px;
+
+color:#8fa3bb;
+
+line-height:24px;
+
+}
+
+@media(max-width:500px){
+
+.card{
+
+padding:22px;
+
+}
+
+.title{
+
+font-size:25px;
+
+}
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+.btn{
+
+height:54px;
+
+font-size:16px;
+
+}
+
+.time{
+
+font-size:32px;
+
+}
+
+}
+
+</style>
+<div class="stars"></div>
+
+<div class="wrapper">
+
+  <div class="card">
+
+    <div class="logo">
+      <img src="https://i.ibb.co/sdjzjd48/IMG-20260710-195346-147.jpg" alt="IMG-20260710-195346-147" border="0" /" alt="Logo">
+    </div>
+
+    <h1 class="title">𝗬𝗢𝗨𝗥 𝗦𝗔𝗛𝗜𝗟</h1>
+
+    <p class="subtitle">
+      Join our community for
+      <span class="highlight">Premium Signals</span>,
+      Your Destination is Near.
+    </p>
+
+    <a class="btn" id="joinBtn" href="#">
+      🚀 JOIN TELEGRAM CHANNEL
+    </a>
+
+    <div class="grid">
+
+   
+
+    </div>
+
+    <div class="timer">
+
+      <div class="timer-title">
+        Next Update In
+      </div>
+
+      <div class="time" id="countdown">
+        20
+      </div>
+
+    </div>
+
+    <div class="footer">
+      ©2026 @trendinsightads • All Rights Reserved
+    </div>
+
+  </div>
+
+</div>
+<script>
+
+// =========================
+// COMMUNITY LINK
+// =========================
+
+const COMMUNITY_URL = "https://t.me/+f8mcg75P4rphMzc1";
+
+// Join Button
+
+document
+.getElementById("joinBtn")
+.addEventListener("click",function(e){
+
+e.preventDefault();
+
+window.open(COMMUNITY_URL,"_blank");
+
+});
+
+// =========================
+// COUNTDOWN
+// =========================
+
+let seconds = 20;
+
+const countdown =
+document.getElementById("countdown");
+
+setInterval(function(){
+
+if(seconds>0){
+
+seconds--;
+
+countdown.innerHTML=seconds;
+
+}else{
+
+countdown.innerHTML="Ready";
+
+}
+
+},1000);
+
+
+// =========================
+// STARS
+// =========================
+
+const stars =
+document.querySelector(".stars");
+
+for(let i=0;i<120;i++){
+
+const star =
+document.createElement("span");
+
+star.className="star";
+
+star.style.left=Math.random()*100+"%";
+
+star.style.top=Math.random()*100+"%";
+
+star.style.animationDelay=
+Math.random()*5+"s";
+
+star.style.opacity=Math.random();
+
+star.style.transform=
+"scale("+(Math.random()*1.5+0.5)+")";
+
+stars.appendChild(star);
+
+}
+
+
+// =========================
+// CARD ANIMATION
+// =========================
+
+const card =
+document.querySelector(".card");
+
+card.animate(
+
+[
+{
+opacity:0,
+transform:"translateY(40px)"
+},
+
+{
+opacity:1,
+transform:"translateY(0)"
+}
+
+],
+
+{
+
+duration:900,
+
+fill:"forwards",
+
+easing:"ease-out"
+
+}
+
+);
+
+
+// =========================
+// BUTTON RIPPLE
+// =========================
+
+document.querySelectorAll(".btn").forEach(btn=>{
+
+btn.addEventListener("click",function(e){
+
+const ripple=
+document.createElement("span");
+
+const size=
+Math.max(
+btn.clientWidth,
+btn.clientHeight
+);
+
+ripple.style.width=size+"px";
+
+ripple.style.height=size+"px";
+
+ripple.style.position="absolute";
+
+ripple.style.left=
+(e.offsetX-size/2)+"px";
+
+ripple.style.top=
+(e.offsetY-size/2)+"px";
+
+ripple.style.borderRadius="50%";
+
+ripple.style.background=
+"rgba(255,255,255,.35)";
+
+ripple.style.pointerEvents="none";
+
+ripple.style.transform="scale(0)";
+
+ripple.style.transition=".6s";
+
+btn.appendChild(ripple);
+
+requestAnimationFrame(()=>{
+
+ripple.style.transform="scale(3)";
+
+ripple.style.opacity="0";
+
+});
+
+setTimeout(()=>{
+
+ripple.remove();
+
+},650);
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
